@@ -1,211 +1,352 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="contact.css" />
-  <link rel="stylesheet" href="header.css" />
-  <link rel="stylesheet" href="footer.css" />
-  <link rel="stylesheet" href="skill.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AB</title>
+    <link rel="stylesheet" href="css/erikacontact.css" />
+    <link rel="stylesheet" href="css/page.css" />
+    <link rel="stylesheet" href="css/pagetest.css">
+    <link rel="stylesheet" href="css/services.css">
+    <link rel="stylesheet" href="css/propos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
 
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
 </head>
 
-<header>
-  <div class="logo">
-    <a href="index.html"><span>Port</span>Folio<span>.</span></h2>
-  </div>
-  <ul class="menu">
-    <li><a href="#accueil">Accueil</a></li>
-    <li><a href="#about">A propos</a></li>
-    <li><a href="#project">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-
-  <div class="responsive-menu"></div>
-
-</header>
-
-
-<script>
-  var toggle_menu = document.querySelector('.responsive-menu');
-  var menu = document.querySelector('.menu');
-  toggle_menu.onclick = function () {
-    toggle_menu.classList.toggle('active');
-    menu.classList.toggle('responsive')
-  }
-</script>
-
-
 <body>
-  <section id="accueil" class="hero">
-    <div class="hero-text">
-      <p>Salut, je suis</p>
-      <h1>Armel BEDJRA</h1>
-      <h2>Un développeur WEB </h2>
-      <h3>Spécialisé au BACKEND</h3>
-      <div class="hero-buttons">
-        <a href="#contact" class="btn primary">Contactez-moi</a>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <img src="images/ab.png" alt="Logo" class="logo-img">
+                </a>
+            </div>
 
-        <a onclick="window.open('./assets/ArmelB.pdf')" class="btn secondary" target="_blank">Mon CV </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#propos" class="nav-link">À propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
 
-      </div>
-      <div class="social-icons">
-        <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-        <a href="#"><i class="fab fa-github"></i></a>
-        <a href="#"><i class="fab fa-twitter"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-      </div>
-    </div>
-    <div class="hero-image">
-
-      <img src="./assets/profile.JPG" />
-    </div>
-  </section>
-  <section id="about" class="about-section" style="padding-top: 40px;">
-
-    <div class="tech-icons">
-      <img src="./assets/ang.png" alt="Angular" />
-      <img src="./assets/reacts.jpg" alt="React" />
-      <img src="./assets/boot.png" alt="Flask" />
-      <img src="./assets/flask.png" alt="Spring Boot" />
-    </div>
-
-    <div class="about-text">
-      <h1>Armel BEDJRA</h1>
-
-      <h1 class="ab">Un bâtisseur du code</h1>
-      <p>
-        Je suis Armel Bedjra, développeur web full-stack avec 2 ans d’expérience. Passionné par la création
-        d’interfaces modernes et de solutions backend efficaces, je travaille avec des technologies comme Angular,
-        React, Flask et Spring Boot.
-      </p>
-      <p>
-        J’aime transformer les idées en applications concrètes et performantes.Je participe également à des projets
-        collaboratifs.
-      </p>
-      <p>
-        Mon objectif est de livrer des solutions fiables et évolutives, avec une attention particulière portée à
-        l’expérience utilisateur.
-      </p>
-    </div>
-  </section>
-
-  <section class="project" id="project" style="background-color: black; padding-bottom: 20px;">
-    <pre></pre>
-    <h3 style="text-align: center; color: white; padding-top: 10px; margin-bottom: -30px;">REALISATION</h3>
-    <div class="section__container contact__container">
-
-      <div class="heroimag">
-        <img src="assets/rea/api2.png" alt="contact" />
-      </div>
-
-      <div class="heroimag">
-        <img src="assets/rea/Api3.png" alt="contact" />
-      </div>
-
-    </div>
-    <div class="section__container contact__container">
-
-      <div class="heroimag">
-        <img src="assets/rea/bord.png" alt="contact" />
-      </div>
-
-      <div class="heroimag">
-        <img src="assets/rea/redst.png" alt="contact" />
-      </div>
-
-    </div>
-
-    <div class="section__container contact__container">
-
-      <div class="heroimag">
-        <img src="assets/rea/An.png" alt="contact" />
-      </div>
-
-      <div class="heroimag">
-        <img src="assets/rea/coffee.png" alt="contact" />
-      </div>
-
-    </div>
+            <div class="nav-right">
+                <div class="language-selector" id="languageSelector">
+                    <div class="language-button" id="languageButton">
+                        <div class="flag-icon flag-fr" id="currentFlag"></div>
+                        <span class="language-text" id="currentLang">Français</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </div>
 
 
-  </section>
+                    <div class="language-dropdown" id="languageDropdown">
+                        <div class="language-option active" data-lang="fr">
+                            <div class="flag-icon flag-fr"></div>
+                            <span>Français</span>
+                        </div>
 
-  <section class="contact" id="contact">
-    <div class="section__container contact__container">
-      <div class="contact__content">
-        <h2 class="section__header">Contact Me</h2>
-
-        <form action="/">
-          <div class="input__row">
-            <input type="text" placeholder="Nom" />
-            <input type="text" placeholder=" Email" />
-          </div>
-          <input type="text" placeholder=" Message" />
-          <button class="btn" type="submit"> <a href="#"> ENVOYER </a> </button>
-        </form>
-      </div>
-
-      <div class="heroimage">
-
-        <img src="assets/me.jpg" alt="contact" />
-      </div>
-    </div>
-  </section>
+                        <div class="language-option" data-lang="en">
+                            <div class="flag-icon flag-en"></div>
+                            <span>English</span>
+                        </div>
+                    </div>
 
 
-  <footer class="foote">
-    <div class="footer-container">
-      <div class="bas">
-        <p href="index.html" class="pp">
-          <span>Port</span>Folio<span>.</span>
-        </p>
-      </div>
-      <ul class="men">
-        <div class="reseaux">
-          <ul class="menu">
-            <li><a href="#accueil">Accueil</a></li>
-            <li><a href="#about">A propos</a></li>
-            <li><a href="#project">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+                    <script>
+                        document.querySelectorAll('.language-option').forEach(option => {
+                            option.addEventListener('click', function () {
+                                document.querySelectorAll('.language-option').forEach(opt => opt.classList.remove('active'));
+                                this.classList.add('active');
+
+                                const lang = this.getAttribute('data-lang');
+                                console.log('Langue sélectionnée:', lang);
+                            });
+                        });
+                    </script>
+
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
         </div>
-      </ul>
-      <div class="bass">
-        <p>
-          Copyright © 2025 by Armel BEDJRA - Tous droits réservés
-        </p>
-      </div>
+    </nav>
+
+    <div>
+        <h1 id="welcomeText"></h1>
+        <p id="descriptionText"></p>
     </div>
-  </footer>
+
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+
+            <h1 class="hero-title" data-aos="fade-right">
+                Du code,<br>
+                Des solutions.<br>
+                <span style="color:#234A90;">Qui fonctionnent</span>
+            </h1>
+
+            <p class="hero-description" data-aos="fade-right">
+               Développeur web passionné, je crée des applications fiables,
+scalables et pensées pour la performance.
+            </p>
+
+            <div class="hero-actions" data-aos="fade-up">
+                <a href="#services" class="cta-button">Découvrir nos services</a>
+
+                <div class="testimonial">
+                    <div class="testimonial-avatars">
+                        <img src="images/img3.svg" alt="Clients satisfaits">
+                    </div>
+
+                    <span class="testimonial-text">
+                        <span class="testimonial-number">+1</span> ans <br>
+                        d'experience
+                    </span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="main" data-aos="fade-up">
+            <img src="images/imge2.svg" alt="Illustration principale">
+        </div>
+    </section>
 
 
 
+    <!---
+    <section class="services-section" id="services">
+        <h1 id="servicesTitle">NOS SERVICES</h1>
+        <p class="intro" id="servicesIntro">Découvrez nos services</p>
+        <div class="services-container">
+
+            <div class="service-card" data-aos="fade-up">
+                <img src="images/transfert-bks.png" alt="Transferts d'argent">
+                <h2 id="service1Title">Transferts d'argent</h2>
+                <p id="service1Desc">Transferts rapides et sécurisés à Aflao (bientôt Accra), avec offres et tarifs
+                    compétitifs.</p>
+                <a href="#" class="readmore" id="service1More">Lire Plus <span>↗</span></a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="images/serv2.jpg" alt="Épargne & Investissement">
+                <h2 id="service2Title">Épargne & Investissement</h2>
+                <p id="service2Desc">Épargne sécurisée : comptes à intérêts, dépôts à terme (4-7%), microfinance.</p>
+                <a href="#" class="readmore" id="service2More">Lire Plus <span>↗</span></a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="images/location-bks.png" alt="Location & Hébergement">
+                <h2 id="service3Title">Location & Hébergement</h2>
+                <p id="service3Desc">Location de voitures, villas et appartements meublés à Accra (prochainement
+                    ailleurs au Ghana).</p>
+                <a href="#" class="readmore" id="service3More">Lire Plus <span>↗</span></a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="propos" class="about-section">
+        <div class="container" data-aos="fade-right>
+            <div class=" content-wrapper">
+
+            <h1 class="company-name">BUYOR KING SOLUTION</h1>
+
+            <p class="company-description">
+                est une entreprise spécialisée dans les transferts d'argent, l'échange de devises et les
+                solutions d'épargne et d'investissement.
+            </p>
+
+            <a href="#" class="cta-button">En savoir plus</a>
+        </div>
+        </div>
+    </section>
+---->
+    <section class="contact-section" id="contact">
+        <div class="contact-left">
+            <h2 id="contactTitle">CONTACTEZ - NOUS</h2>
+            <p class="subtitle" id="contactSubtitle">Envoyez-nous un message</p>
+
+            <div class="info-grid">
+                <div class="info-item" data-aos="fade-up">
+                    <div class="icon-box">
+                        <img src="images/location.svg" alt="Adresse">
+                    </div>
+                    <span id="addressText">Lome - Togo</span>
+                </div>
+
+                <div class="info-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon-box">
+                        <img src="images/email.svg" alt="Email">
+                    </div>
+                    <span id="emailText">Email : armelbedjra12@gmail.com</span>
+                </div>
+
+                <div class="info-item " data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon-box">
+                        <img src="images/phone.svg" alt="Téléphone">
+                    </div>
+                    <span id="phoneText">(+228) 97 94 38 44</span>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <input id="contactName" type="text" placeholder="Entrez votre nom..." />
+            <input id="contactPhone" type="tel" placeholder="Entrez votre numéro..." />
+            <textarea id="contactMessage" placeholder="Entrez votre message..."></textarea>
+            <button type="submit" id="contactButton">Envoyer le message</button>
+        </form>
+
+    </section>
 
 
-  <script>
-    var toggle_menu = document.querySelector('.responsive-menu');
-    var menu = document.querySelector('.menu');
-    toggle_menu.onclick = function () {
-      toggle_menu.classList.toggle('active');
-      menu.classList.toggle('responsive')
-    }
-  </script>
+    <footer class="footer">
+        <div class="footer-image">
+            <img src="images/logofin.svg" alt="image" />
+        </div>
+        <div class="footer-container">
+            <div class="logo-placeholder">
+                <img src="images/ab.png" alt="" height="150px">
+            </div>
+            <br>
+            <div class="footer-parent">
+                <div class="footer-left">
+                    <p id="footerText">
+                        Envoyez de l’argent à vos proches, mettez de côté quand vous le souhaitez,
+                        ou faites grandir votre argent avec des intérêts. Rapide et sécurisé !
+                    </p>
+                </div>
+                <div class="footer-right">
+                    <p id="openingHours1">Lundi - Vendredi : 9h00 - 17h00</p>
+                    <p id="openingHours2">Samedi : 10h00 - 15h00</p>
+                    <p id="openingHours3">Dimanche : Fermé</p>
+                </div>
+            </div>
+        </div>
+        <hr />
+        <div class="footer-bottom">
+            <p id="copyright">Copyright 2025. Tous droits réservés</p>
+            <a>By Armel BEDJRA</a>
+        </div>
+    </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <script>
-    AOS.init({
-      duration: 1000,  // Durée de l'animation (en ms)
-      easing: 'ease-in-out',  // Easing de l'animation
-      once: true,  // Animation qui se déclenche seulement une fois
-    });
-  </script>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sections = document.querySelectorAll("section[id]");
+            const navLinks = document.querySelectorAll(".nav-link");
+
+            window.addEventListener("scroll", () => {
+                let current = "";
+
+                sections.forEach((section) => {
+                    const sectionTop = section.offsetTop - 80;
+                    const sectionHeight = section.offsetHeight;
+
+                    if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                        current = section.getAttribute("id");
+                    }
+                });
+
+                navLinks.forEach((link) => {
+                    link.classList.remove("active");
+                    if (link.getAttribute("href").includes(current)) {
+                        link.classList.add("active");
+                    }
+                });
+            });
+        });
+
+        // Définir la langue par défaut au chargement
+        document.addEventListener("DOMContentLoaded", () => {
+            updatePageContent("en");
+
+            // Mettre à jour l'affichage de la langue sélectionnée
+            currentFlag.className = "flag-icon flag-en";
+            currentLang.textContent = "English";
+
+            // Marquer le bouton anglais comme actif
+            languageOptions.forEach((opt) => {
+                opt.classList.remove("active");
+                if (opt.dataset.lang === "en") {
+                    opt.classList.add("active");
+                }
+            });
+        });
+
+    </script>
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const form = document.getElementById("contactForm");
+            const languageDropdown = document.getElementById("languageDropdown");
+            let currentLang = "en"; // Langue par défaut
+
+            // Gestion du changement de langue dans le dropdown
+            languageDropdown.querySelectorAll(".language-option").forEach(option => {
+                option.addEventListener("click", () => {
+                    currentLang = option.dataset.lang;
+
+                    // Mise à jour visuelle des options actives
+                    languageDropdown.querySelectorAll(".language-option").forEach(opt => opt.classList.remove("active"));
+                    option.classList.add("active");
+                });
+            });
+
+            // Gestion de l'envoi du formulaire
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const name = document.getElementById("contactName").value.trim();
+                const phone = document.getElementById("contactPhone").value.trim();
+                const message = document.getElementById("contactMessage").value.trim();
+
+                if (!name || !phone || !message) {
+                    alert(currentLang === "fr"
+                        ? "Veuillez remplir tous les champs."
+                        : "Please fill in all fields.");
+                    return;
+                }
+
+                let fullMessage;
+                if (currentLang === "fr") {
+                    fullMessage = `Bonjour, je me nomme ${name} (${phone}).%0A%0AJe vous contacte au sujet suivant :%0A${message}`;
+                } else {
+                    fullMessage = `Hello, my name is ${name} (${phone}).%0A%0AI am contacting you regarding the following:%0A${message}`;
+                }
+
+                const whatsappNumber = "22897943844"; // Numéro au format international (sans +)
+                const whatsappURL = `https://wa.me/${whatsappNumber}?text=${fullMessage}`;
+
+                window.open(whatsappURL, "_blank");
+            });
+        });
+    </script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // durée de l'animation
+            once: true // animation ne se répète pas au scroll vers le haut
+        });
+    </script>
+
+    <script src="Js/langue.js"></script>
 
 </body>
 
