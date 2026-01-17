@@ -49,9 +49,8 @@ const translations = {
     heroTitle: `Du code,<br>Des solutions.<br><span style="color: #2563eb;">Qui fonctionnent</span>`,
     heroDescription:
       "Développeur web passionné, je crée des applications fiables,scalables et pensées pour la performance.",
-    ctaButton: "Nos Services",
-    testimonialText: `<span class="testimonial-number">+1</span> ans <br> d'experience`,
-
+    ctaButton: "Telecharger Cv",
+    ctaButton2: "Contact Moi",
 
     // Services
     servicesTitle: "NOS SERVICES",
@@ -97,8 +96,8 @@ const translations = {
     heroTitle: `Code,<br>Solutions.<br><span style="color: #2563eb;">That work</span>`,
     heroDescription:
       "Passionate web developer, I build reliable, scalable applications designed for performance.",
-    ctaButton: "Our Services",
-    testimonialText: `<span class="testimonial-number">+1</span> year <br> of experience`,
+    ctaButton: "Download Cv",
+    ctaButton2: "Contact Me",
 
     // Services
     servicesTitle: "OUR SERVICES",
@@ -169,7 +168,8 @@ function updatePageContent(lang) {
   navLinks[3].textContent = t.contact;
   document.querySelector(".hero-title").innerHTML = t.heroTitle;
   document.querySelector(".hero-description").textContent = t.heroDescription;
-  document.querySelector(".cta-button").textContent = t.ctaButton;
+  document.getElementById("btnCv").textContent = t.ctaButton;
+  document.getElementById("btnContact").textContent = t.ctaButton2;
   document.querySelector(".testimonial-text").innerHTML = t.testimonialText;
 
   // Services
