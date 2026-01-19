@@ -27,6 +27,8 @@
   min-width: 320px;
 }
 
+
+
 /* === Présentation === */
 .intro {
   border-left: 4px solid #3b82f6;
@@ -148,15 +150,26 @@
   color: #94a3b8;
 }
 
+.about-left {
+  margin-left: -100px;
+}
+
 /* === Responsive === */
 @media (max-width: 900px) {
   .about-grid {
     flex-direction: column;
   }
+
+
 }
 
 /* === Responsive pour petits écrans mobiles === */
 @media (max-width: 600px) {
   .container {
     margin-left: 7px;
-  }  }
+  }
+
+  .about-left {
+  margin-left: 20px;
+}
+}

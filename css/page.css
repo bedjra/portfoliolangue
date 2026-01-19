@@ -485,6 +485,14 @@ h1 {
     box-shadow: 0 0 25px rgba(37, 99, 235, 0.3);
 }
 
+.maine img {
+    height: 500px;
+    width: 750px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 2px solid #2563eb;
+    box-shadow: 0 0 25px rgba(37, 99, 235, 0.3);
+}
 
 
 /* Responsive */
@@ -578,6 +586,12 @@ h1 {
     .main img {
         width: 100%;
         max-width: 780px;
+        height: auto;
+    }
+
+    .maine img {
+        width: 100%;
+        max-width: 880px;
         height: auto;
     }
 }
