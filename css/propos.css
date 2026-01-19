@@ -1,137 +1,162 @@
-/* Container */
+/* === Container général === */
 .about-section {
-  background: linear-gradient(135deg, #1e293b, #334155, #1e293b);
-  color: #f0f0f0;
-  padding: 60px 20px;
-  font-family: Arial, sans-serif;
+  background: #27374e;
+  ;
+  color: #f8fafc;
+  padding-top: 80px;
+  padding-bottom: 50px;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
 }
 
+/* Container central */
 .container {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
 }
 
-/* Grid 2 colonnes */
+/* === Grid 2 colonnes === */
 .about-grid {
   display: flex;
+  gap: 50px;
   flex-wrap: wrap;
-  gap: 40px;
 }
 
-.about-left, .about-right {
+.about-left,
+.about-right {
   flex: 1;
-  min-width: 300px;
+  min-width: 320px;
 }
 
-/* Présentation */
+/* === Présentation === */
 .intro {
-  border-left: 4px solid #f97316;
-  padding-left: 16px;
-  margin-bottom: 20px;
+  border-left: 4px solid #3b82f6;
+  padding-left: 20px;
+  margin-bottom: 25px;
 }
 
 .name {
-  font-size: 2.5rem;
-  font-weight: bold;
-  margin-bottom: 8px;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
 }
 
 .role {
   font-size: 1.5rem;
-  color: #fb923c;
-  margin-bottom: 16px;
+  color: #3b82f6;
+  font-weight: 500;
+  margin-bottom: 20px;
 }
 
 .highlight {
-  color: #fb923c;
-  font-weight: bold;
+  color: #3b82f6;
+  font-weight: 600;
 }
 
 .description p {
-  margin-bottom: 12px;
-  line-height: 1.6;
+  margin-bottom: 14px;
+  line-height: 1.8;
+  font-size: 1rem;
+  color: #e2e8f0;
 }
 
-/* Section droite */
+/* === Section droite === */
 .section {
-  margin-bottom: 40px;
+  margin-bottom: 45px;
 }
 
 .section-title {
-  font-size: 1.8rem;
-  font-weight: bold;
+  font-size: 1.75rem;
+  font-weight: 700;
   display: flex;
   align-items: center;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .section-title .number {
-  background: #fb923c;
+  background: #3b82f6;
   color: #fff;
-  font-weight: bold;
-  padding: 4px 10px;
-  border-radius: 6px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 8px;
   margin-right: 12px;
+  font-family: monospace;
+  font-size: 1rem;
 }
 
-/* Jobs & Education */
-.job, .education {
-  background: rgba(52, 64, 84, 0.6);
-  padding: 20px;
+/* === Jobs & Education === */
+.job,
+.education {
+  background: rgba(30, 41, 59, 0.85);
+  padding: 22px;
   border-radius: 12px;
   margin-bottom: 20px;
-  border: 1px solid rgba(251, 115, 54, 0.5);
+  border-left: 4px solid #fcfcfc;
   transition: all 0.3s ease;
 }
 
-.job:hover, .education:hover {
-  border-color: #fb923c;
-  transform: translateY(-3px);
+.job:hover,
+.education:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  border-left-color: #3b82f6;
 }
 
-.job-date, .edu-date {
-  color: #fb923c;
-  font-weight: bold;
+.job-date,
+.edu-date {
+  color: #3b82f6;
+  font-weight: 600;
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
 }
 
-.job-title, .edu-title {
-  font-size: 1.2rem;
-  font-weight: bold;
+.job-title,
+.edu-title {
+  font-size: 1.25rem;
+  font-weight: 600;
   margin-bottom: 6px;
+  color: #f8fafc;
 }
 
 .job-company {
-  color: #cbd5e1;
+  color: #94a3b8;
   display: block;
   margin-bottom: 12px;
+  font-size: 0.95rem;
 }
 
 .job-tasks {
   list-style: none;
-  padding-left: 16px;
+  padding-left: 18px;
 }
 
 .job-tasks li {
-  border-left: 2px solid rgba(251, 115, 54, 0.5);
+  border-left: 3px solid #fdf7f3;
   padding-left: 10px;
   margin-bottom: 6px;
   font-size: 0.95rem;
-}
-
-/* Footer */
-.about-footer {
-  text-align: center;
-  margin-top: 40px;
-  border-top: 1px solid rgba(255,255,255,0.2);
-  padding-top: 20px;
   color: #cbd5e1;
 }
 
-/* Responsive */
+/* === Footer === */
+.about-footer {
+  text-align: center;
+  margin-top: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 22px;
+  color: #94a3b8;
+}
+
+/* === Responsive === */
 @media (max-width: 900px) {
   .about-grid {
     flex-direction: column;
   }
 }
+
+/* === Responsive pour petits écrans mobiles === */
+@media (max-width: 600px) {
+  .container {
+    margin-left: 7px;
+  }  }
